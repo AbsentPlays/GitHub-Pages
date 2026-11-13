@@ -1,5 +1,8 @@
 # GitHub-Pages
 
+![Banner](images/banner.png)
+
+
 Welcome to the official repository for my GitHub Pages website! You will find different GitHub pages that are free to use for anyone.
 
 ---
