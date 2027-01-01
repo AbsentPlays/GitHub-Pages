@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="apple-touch-icon" href="images/logo.png">
+
+    <!-- Primary SEO Meta Tags -->
+    <title>[US] GALAXY 2X PVE | Official Rust Server</title>
+    <meta name="title" content="[US] GALAXY 2X PVE | Official Rust Server">
+    <meta name="description" content="Official website for [US] Galaxy 2x PVE Monthly Rust Server. A friendly, heavily modded PVE server with 2x gather, raidable bases, and boss events. Connect: 91.229.114.90:28048">
+    <meta name="keywords" content="Rust server, Rust PVE, Galaxy 2x PVE, Rust raidable bases, Rust monthly wipe, Rust PVE server US, Rust custom boss events, 91.229.114.90:28048">
+    <meta name="author" content="Galaxy Rust Community">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://galaxyrustservers.github.io/">
+
+    <!-- Open Graph / Facebook / Discord SEO -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://galaxyrustservers.github.io/">
+    <meta property="og:title" content="[US] GALAXY 2X PVE | Official Rust Server">
+    <meta property="og:description" content="A friendly, heavily modded PVE server with 2x gather, raidable bases, and boss events. No PvP ambushes, no offline raids, no rush. Connect: 91.229.114.90:28048">
+    <meta property="og:image" content="https://galaxyrustservers.github.io/images/topbanner.png">
+
+    <!-- Twitter Meta Tags -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://galaxyrustservers.github.io/">
+    <meta property="twitter:title" content="[US] GALAXY 2X PVE | Official Rust Server">
+    <meta property="twitter:description" content="A friendly, heavily modded PVE server with 2x gather, raidable bases, and boss events. No PvP ambushes, no offline raids, no rush.">
+    <meta property="twitter:image" content="https://galaxyrustservers.github.io/images/topbanner.png">
+
+    <!-- Structured Data (JSON-LD Schema for Google Search) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoGame",
+      "name": "[US] GALAXY 2X PVE",
+      "gamePlatform": "PC",
+      "genre": "Survival",
+      "url": "https://galaxyrustservers.github.io/",
+      "image": "https://galaxyrustservers.github.io/images/logo.png",
+      "description": "Official landing page for [US] Galaxy 2x PVE Rust Server."
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        amberRust: {
+                            DEFAULT: '#f59e0b',
+                            bright: '#fbbf24',
+                            dark: '#b45309',
+                        },
+                        surface: {
+                            black: '#050505',
+                            card: '#0b0b0d',
+                            bar: '#121215',
+                            line: '#222227',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Orbitron', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-surface-black text-gray-200 antialiased selection:bg-amberRust selection:text-black">
+
+    <!-- Sticky Top Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-surface-black/85 backdrop-blur-md border-b border-surface-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <!-- Brand Block with Corner Brackets -->
+            <a href="https://galaxyrustservers.github.io/" class="flex items-center gap-3 group">
+                <div class="corner-box w-8 h-8 border border-white/15 bg-surface-card overflow-hidden flex items-center justify-center shrink-0">
+                    <img src="images/logo.png" alt="Galaxy 2X PVE Logo" class="w-full h-full object-cover" onerror="this.onerror=null; this.outerHTML='<span class=\'font-display font-black text-amberRust text-sm\'>G</span>'">
+                </div>
+                <div class="leading-tight">
+                    <span class="font-display font-extrabold text-xs sm:text-sm tracking-wider text-white uppercase block group-hover:text-amberRust transition-colors">
+                        GALAXY <span class="text-amberRust">2X PVE</span>
+                    </span>
+                    <span class="font-mono text-[11px] text-gray-400 block">91.229.114.90:28048</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <div class="hidden md:flex items-center gap-8 font-mono text-xs uppercase tracking-widest text-gray-300">
+                <a href="#features" class="hover:text-amberRust transition-colors">FEATURES</a>
+                <a href="#schedule" class="hover:text-amberRust transition-colors">WIPE CYCLE</a>
+                <a href="#rules" class="hover:text-amberRust transition-colors">RULES</a>
+            </div>
+
+            <!-- Primary Discord CTA -->
+            <a href="https://discord.gg/VbzCrNtYEx" target="_blank" rel="noopener noreferrer"
+               class="hidden sm:inline-flex items-center justify-center bg-amberRust hover:bg-amberRust-bright text-black font-mono font-bold text-xs uppercase tracking-widest px-5 py-2.5 rounded-sm transition-colors">
+                JOIN DISCORD
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-300 hover:text-white focus:outline-none" aria-label="Toggle navigation menu">
+                <i data-lucide="menu" class="w-5 h-5"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-surface-card border-b border-surface-line px-4 py-4 space-y-3 font-mono text-xs uppercase tracking-wider">
+            <a href="#features" class="block py-1.5 text-gray-300 hover:text-amberRust">FEATURES</a>
+            <a href="#schedule" class="block py-1.5 text-gray-300 hover:text-amberRust">WIPE CYCLE</a>
+            <a href="#rules" class="block py-1.5 text-gray-300 hover:text-amberRust">RULES</a>
+            <a href="https://discord.gg/VbzCrNtYEx" target="_blank" rel="noopener noreferrer"
+               class="block text-center bg-amberRust hover:bg-amberRust-bright text-black font-bold py-2.5 rounded-sm mt-2">
+                JOIN DISCORD
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="relative overflow-hidden border-b border-surface-line">
+        <!-- Atmospheric Background Artwork -->
+        <div class="absolute inset-0 z-0">
+            <img src="images/topbanner.png" alt="Galaxy Rust Server Outpost Under Night Sky" class="w-full h-full object-cover object-center opacity-70" onerror="this.onerror=null; this.style.display='none'">
+            <div class="absolute inset-0 bg-gradient-to-r from-surface-black/90 via-surface-black/50 to-surface-black/35"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-surface-black via-transparent to-surface-black/35"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12">
+            <!-- Main Split Hero Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+                <!-- Left Column: Title, Intro & Direct Connect -->
+                <div class="lg:col-span-7 space-y-5">
+                    <h1 class="font-display font-black uppercase text-white leading-[0.94] text-5xl sm:text-7xl lg:text-[76px] tracking-tight">
+                        <span class="block">[US]</span>
+                        <span class="block">GALAXY</span>
+                        <span class="block text-amberRust">2X PVE</span>
+                    </h1>
+
+                    <p class="text-sm sm:text-base text-gray-200 max-w-xl leading-relaxed pt-1">
+                        Find your footing and enjoy the game. A friendly, heavily modded PVE server with 2x gather, raidable bases and boss events. No PvP ambushes, no offline raids, no rush.
+                    </p>
+
+                    <!-- Direct Connect Console Bar with Corner Brackets -->
+                    <div class="panel-dark corner-box max-w-xl p-4 rounded-sm">
+                        <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-widest text-gray-400 mb-2.5">
+                            <span>DIRECT CONNECT</span>
+                            <span>F1 CONSOLE</span>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+                            <div class="flex-1 bg-surface-black/95 border border-white/10 rounded-sm px-3.5 py-2.5 font-mono text-xs sm:text-sm text-gray-200 select-all overflow-x-auto flex items-center">
+                                <span id="connect-command">client.connect 91.229.114.90:28048</span>
+                            </div>
+
+                            <div class="flex items-center gap-2 shrink-0">
+                                <button id="copy-btn" onclick="copyConsoleCommand()" type="button"
+                                        class="inline-flex items-center justify-center gap-1.5 bg-amberRust hover:bg-amberRust-bright text-black font-mono font-bold text-xs uppercase tracking-wider px-4 py-2.5 rounded-sm transition-colors cursor-pointer">
+                                    <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                    <span id="copy-text">COPY</span>
+                                </button>
+
+                                <a href="steam://connect/91.229.114.90:28048"
+                                   class="inline-flex items-center justify-center bg-surface-card hover:bg-surface-bar text-white border border-white/15 font-mono font-bold text-xs uppercase tracking-wider px-4 py-2.5 rounded-sm transition-colors">
+                                    JOIN
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-4 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest text-gray-300">
+                        <span>1 • LAUNCH RUST</span>
+                        <span>2 • PRESS F1</span>
+                        <span>3 • PASTE &amp; ENTER</span>
+                    </div>
+                </div>
+
+                <!-- Right Column: Live Status Telemetry Card -->
+                <div class="lg:col-span-5 lg:justify-self-end w-full max-w-md">
+                    <div class="panel-dark corner-box p-6 rounded-sm space-y-5">
+                        <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-widest">
+                            <span class="text-gray-400">LIVE STATUS</span>
+                            <!--span id="server-status-label" class="inline-flex items-center gap-1.5 text-orange-500">
+                                <span class="w-1.5 h-1.5 rounded-full bg-orange-500 status-dot"></span>
+                                OFFLINE
+                            </span-->
+                                <span id="server-status-label" class="inline-flex items-center gap-1.5 text-green-500"><span class="w-1.5 h-1.5 rounded-full bg-green-500 status-dot"></span>
+                                ONLINE
+                            </span>
+
+                        </div>
+
+                        <div>
+                            <!--h2 id="server-status-heading" class="font-display font-black text-2xl sm:text-3xl text-white uppercase leading-[1.05]">
+                                SERVER<br>OFFLINE
+                            </h2-->
+                            <h2 id="server-status-heading" class="font-display font-black text-2xl sm:text-3xl text-green-500 uppercase leading-[1.05]">
+                                SERVER<br>Up
+                            </h2>
+
+
+                            <p id="server-status-desc" class="text-xs sm:text-sm text-gray-300 mt-3 leading-relaxed">
+                                Fresh wipes are the best time to jump in. Bring a friend and claim a spot.
+                            </p>
+                        </div>
+
+                        <div class="border-t border-white/10 pt-4 space-y-2 font-mono text-[11px]">
+                            <div class="flex items-center justify-between gap-4">
+                                <span class="text-gray-400 uppercase">ADDRESS</span>
+                                <span class="text-white font-semibold">91.229.114.90:28048</span>
+                            </div>
+                            <div class="flex items-center justify-between gap-4">
+                                <span class="text-gray-400 uppercase">WIPE</span>
+                                <span class="text-white font-semibold uppercase">FIRST THURSDAY</span>
+                            </div>
+                            <!--div class="flex items-center justify-between gap-4">
+                                <span class="text-gray-400 uppercase">CHECKED</span>
+                                <span id="checked-utc" class="text-white font-semibold uppercase">23:35 UTC</span>
+                            </div-->
+                        </div>
+
+                        <a href="steam://connect/91.229.114.90:28048"
+                           class="w-full inline-flex items-center justify-between bg-amberRust hover:bg-amberRust-bright text-black font-mono font-bold text-xs uppercase tracking-widest px-4 py-3 rounded-sm transition-colors">
+                            <span>JOIN SERVER</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Quick Stats Strip -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
+            <div class="bg-surface-bar/95 border border-surface-line px-6 py-4 grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-8">
+                <div>
+                    <span class="block font-mono text-[10px] uppercase tracking-widest text-gray-400">GATHER &amp; SMELT</span>
+                    <span class="font-display font-extrabold text-base sm:text-lg text-white uppercase">2X</span>
+                </div>
+                <div>
+                    <span class="block font-mono text-[10px] uppercase tracking-widest text-gray-400">MAP WIPES</span>
+                    <span class="font-display font-extrabold text-base sm:text-lg text-white uppercase">MONTHLY</span>
+                </div>
+                <div>
+                    <span class="block font-mono text-[10px] uppercase tracking-widest text-gray-400">NO PLAYER RAIDS</span>
+                    <span class="font-display font-extrabold text-base sm:text-lg text-white uppercase">PVE</span>
+                </div>
+                <div>
+                    <span class="block font-mono text-[10px] uppercase tracking-widest text-gray-400">BOSSES &amp; BASES</span>
+                    <span class="font-display font-extrabold text-base sm:text-lg text-white uppercase">MODDED</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- New to Rust? Start Here Strip -->
+    <section class="py-12 bg-surface-black border-b border-surface-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 pb-6 border-b border-surface-line">
+                <h2 class="font-display font-black text-xl sm:text-2xl text-white uppercase">
+                    NEW TO RUST? <span class="text-amberRust">START HERE.</span>
+                </h2>
+                <span class="font-mono text-[11px] uppercase tracking-widest text-gray-400">BEGINNER FRIENDLY</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-surface-line pt-6">
+                <div class="pb-6 md:pb-0 md:pr-8 space-y-2">
+                    <span class="block font-mono text-xs text-amberRust">01</span>
+                    <h3 class="font-display font-extrabold text-sm sm:text-base text-white uppercase">LEARN AT YOUR OWN PACE</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                        No PvP ambushes and no offline raids, so a first base is never a lost weekend.
+                    </p>
+                </div>
+
+                <div class="py-6 md:py-0 md:px-8 space-y-2">
+                    <span class="block font-mono text-xs text-amberRust">02</span>
+                    <h3 class="font-display font-extrabold text-sm sm:text-base text-white uppercase">SHORTER GRIND</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                        2x gather and faster smelting get you into monuments, guns and raidable bases sooner.
+                    </p>
+                </div>
+
+                <div class="pt-6 md:pt-0 md:pl-8 space-y-2">
+                    <span class="block font-mono text-xs text-amberRust">03</span>
+                    <h3 class="font-display font-extrabold text-sm sm:text-base text-white uppercase">ADMINS ON HAND</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                        Questions answered in Discord, rule breakers handled, and a community that helps new players.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Server Features & Modifiers Section -->
+    <section id="features" class="py-16 bg-surface-black border-b border-surface-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end pb-10 border-b border-surface-line">
+                <div class="lg:col-span-7">
+                    <span class="block font-mono text-[11px] uppercase tracking-widest text-amberRust mb-2">ON THE SERVER</span>
+                    <h2 class="font-display font-black text-3xl sm:text-5xl text-white uppercase leading-[1.02]">
+                        SERVER<br>
+                        FEATURES<br>
+                        &amp;<br>
+                        MODIFIERS
+                    </h2>
+                </div>
+                <div class="lg:col-span-5">
+                    <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">
+                        Heavily modded and tuned for steady tech-tree progression: intense raidable boss challenges, quality-of-life upgrades and no offline griefing. Easy to start, deep to master.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2x2 Numbered Visual Feature Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-10">
+                <!-- 01 Raidable Bases -->
+                <article class="space-y-3 group">
+                    <div class="relative h-48 sm:h-52 rounded-sm overflow-hidden border border-surface-line bg-surface-card">
+                        <img src="images/raidablebaes.png" alt="Raidable Bases in Rust" class="w-full h-full object-cover object-center opacity-85 group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.style.display='none'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-surface-black/80 via-transparent to-surface-black/40"></div>
+                        <span class="absolute top-3 left-3 font-mono text-xs text-amberRust font-bold">01</span>
+                    </div>
+                    <h3 class="font-display font-extrabold text-sm sm:text-base text-white uppercase">RAIDABLE BASES</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                        Test your explosives against custom NPC raidable bases across multiple difficulty tiers, each stocked with customised loot chests.
+                    </p>
+                </article>
+
+                <!-- 02 2x Gather & Smelting -->
+                <article class="space-y-3 group">
+                    <div class="relative h-48 sm:h-52 rounded-sm overflow-hidden border border-surface-line bg-surface-card">
+                        <img src="images/2xsmithandgathering.png" alt="2x Gather and Smelting Furnace in Rust" class="w-full h-full object-cover object-center opacity-85 group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.style.display='none'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-surface-black/80 via-transparent to-surface-black/40"></div>
+                        <span class="absolute top-3 left-3 font-mono text-xs text-amberRust font-bold">02</span>
+                    </div>
+                    <h3 class="font-display font-extrabold text-sm sm:text-base text-white uppercase">2X GATHER &amp; SMELTING</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                        Accelerated gathering for wood, stone, metal and sulfur, combined with faster furnace smelting so progression never stalls.
+                    </p>
+                </article>
+
+                <!-- 03 Custom Boss Events -->
+                <article class="space-y-3 group">
+                    <div class="relative h-48 sm:h-52 rounded-sm overflow-hidden border border-surface-line bg-surface-card">
+                        <img src="images/custombosses.png" alt="Custom Boss Events and Patrol Helicopter in Rust" class="w-full h-full object-cover object-center opacity-85 group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.style.display='none'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-surface-black/80 via-transparent to-surface-black/40"></div>
+                        <span class="absolute top-3 left-3 font-mono text-xs text-amberRust font-bold">03</span>
+                    </div>
+                    <h3 class="font-display font-extrabold text-sm sm:text-base text-white uppercase">CUSTOM BOSS EVENTS</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                        Automated world events, heavy NPC boss encounters, custom supply drops and patrol helicopter events running around the clock.
+                    </p>
+                </article>
+
+                <!-- 04 No Offline Raiding -->
+                <article class="space-y-3 group">
+                    <div class="relative h-48 sm:h-52 rounded-sm overflow-hidden border border-surface-line bg-surface-card">
+                        <img src="images/noofflineraids.png" alt="No Offline Raiding Locked Door in Rust" class="w-full h-full object-cover object-center opacity-85 group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.style.display='none'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-surface-black/80 via-transparent to-surface-black/40"></div>
+                        <span class="absolute top-3 left-3 font-mono text-xs text-amberRust font-bold">04</span>
+                    </div>
+                    <h3 class="font-display font-extrabold text-sm sm:text-base text-white uppercase">NO OFFLINE RAIDING</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                        Build with confidence. Player structures are protected from player raids and griefing for a stress-free survival run.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wipe Schedule Section -->
+    <section id="schedule" class="py-14 bg-surface-card/60 border-b border-surface-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 pb-6 border-b border-surface-line">
+                <h2 class="font-display font-black text-2xl sm:text-3xl text-white uppercase">
+                    WIPE <span class="text-amberRust">SCHEDULE</span>
+                </h2>
+                <span class="font-mono text-[11px] uppercase tracking-widest text-gray-400">FIRST THURSDAY MONTHLY</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-surface-line pt-6">
+                <div class="pb-6 md:pb-0 md:pr-8 space-y-1.5">
+                    <span class="font-mono text-xs text-amberRust uppercase tracking-wider">01 • MAP WIPE</span>
+                    <h3 class="font-display font-extrabold text-lg text-white uppercase">MONTHLY WIPE</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                        Map wipes occur on the first Thursday of every month synchronized with Facepunch force updates.
+                    </p>
+                </div>
+
+                <div class="pt-6 md:pt-0 md:pl-8 space-y-1.5">
+                    <span class="font-mono text-xs text-amberRust uppercase tracking-wider">02 • BLUEPRINT WIPE</span>
+                    <h3 class="font-display font-extrabold text-lg text-white uppercase">SCHEDULED / ANNOUNCED</h3>
+                    <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                        Blueprint wipes are announced ahead of time in our official Discord so players can plan accordingly.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Server Rules Section -->
+    <section id="rules" class="py-16 bg-surface-black border-b border-surface-line">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end pb-10 border-b border-surface-line">
+                <div class="lg:col-span-7">
+                    <span class="block font-mono text-[11px] uppercase tracking-widest text-amberRust mb-2">HOUSE RULES</span>
+                    <h2 class="font-display font-black text-3xl sm:text-5xl text-white uppercase leading-none">
+                        SERVER<br>RULES
+                    </h2>
+                </div>
+                <div class="lg:col-span-5">
+                    <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">
+                        A few simple rules keep Galaxy welcoming for everyone, whether it is your first wipe or your fiftieth.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-surface-line pt-6">
+                <!-- Left Column Rules (01 & 03) -->
+                <div class="divide-y divide-surface-line md:pr-8">
+                    <div class="py-6 flex items-start gap-5">
+                        <span class="font-display font-black text-2xl text-white/25 select-none shrink-0">01</span>
+                        <div class="space-y-1">
+                            <h3 class="font-display font-extrabold text-sm sm:text-base text-white uppercase">NO RAIDING OR STEALING</h3>
+                            <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                                Player structures, deployed items, loot containers and vehicles are strictly off-limits. Loot what you earn, never what someone else built.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="py-6 flex items-start gap-5">
+                        <span class="font-display font-black text-2xl text-white/25 select-none shrink-0">03</span>
+                        <div class="space-y-1">
+                            <h3 class="font-display font-extrabold text-sm sm:text-base text-white uppercase">NO CHEATING OR EXPLOITING</h3>
+                            <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                                Third-party scripts, macros and map exploit abuse result in an instant permanent ban. No warnings, no appeals.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column Rules (02 & 04) -->
+                <div class="divide-y divide-surface-line md:pl-8">
+                    <div class="py-6 flex items-start gap-5">
+                        <span class="font-display font-black text-2xl text-white/25 select-none shrink-0">02</span>
+                        <div class="space-y-1">
+                            <h3 class="font-display font-extrabold text-sm sm:text-base text-white uppercase">NO TOXICITY OR HARASSMENT</h3>
+                            <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                                Keep global chat and voice communications clean. Hate speech, harassment and racism carry a zero-tolerance policy.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="py-6 flex items-start gap-5">
+                        <span class="font-display font-black text-2xl text-white/25 select-none shrink-0">04</span>
+                        <div class="space-y-1">
+                            <h3 class="font-display font-extrabold text-sm sm:text-base text-white uppercase">NO SPAMMING OR ADVERTISING</h3>
+                            <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                                Avoid self-promotion, advertising external servers or link spam in global text channels.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full-Bleed Join The Galaxy Discord Section -->
+    <section class="relative overflow-hidden border-b border-surface-line">
+        <div class="absolute inset-0 z-0">
+            <img src="images/joindiscordbanner.png" alt="Galaxy Rust Outpost Under Milky Way Night Sky" class="w-full h-full object-cover object-center opacity-70" onerror="this.onerror=null; this.style.display='none'">
+            <div class="absolute inset-0 bg-gradient-to-r from-surface-black/90 via-surface-black/65 to-surface-black/25"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-surface-black/85 via-transparent to-surface-black/45"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24">
+            <div class="max-w-xl space-y-5">
+                <span class="block font-mono text-[11px] uppercase tracking-[0.2em] text-gray-300">COMMUNITY</span>
+
+                <h2 class="font-display font-black text-4xl sm:text-6xl uppercase leading-[0.98]">
+                    <span class="block text-white">JOIN THE</span>
+                    <span class="block text-white">GALAXY</span>
+                    <span class="block text-amberRust">DISCORD</span>
+                </h2>
+
+                <p class="text-xs sm:text-sm text-gray-200 leading-relaxed max-w-md">
+                    Get event notifications, report issues to admins, trade resources with other players and take part in community giveaways.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[10px] sm:text-[11px] uppercase tracking-wider text-gray-200 pt-1">
+                    <span>• EVENT NOTIFICATIONS</span>
+                    <span>• REPORT ISSUES TO ADMINS</span>
+                    <span>• TRADE RESOURCES</span>
+                    <span>• COMMUNITY GIVEAWAYS</span>
+                </div>
+
+                <div class="pt-3">
+                    <a href="https://discord.gg/VbzCrNtYEx" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 bg-amberRust hover:bg-amberRust-bright text-black font-mono font-bold text-xs uppercase tracking-wider px-5 py-3 rounded-sm transition-colors">
+                        <span>CONNECT TO GALAXY DISCORD</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-surface-black py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+            <div class="space-y-2">
+                <div class="flex items-center gap-2.5">
+                    <img src="images/logo.png" alt="Galaxy Logo" class="w-5 h-5 rounded-sm object-cover" onerror="this.style.display='none'">
+                    <span class="font-display font-extrabold text-xs tracking-wider text-white uppercase">GALAXY <span class="text-amberRust">2X PVE</span></span>
+                </div>
+                <p class="font-mono text-xs text-gray-400">91.229.114.90:28048</p>
+                <p class="font-mono text-[10px] uppercase tracking-wider text-gray-500">
+                    © 2026 GALAXY RUST SERVERS • NOT AFFILIATED WITH FACEPUNCH STUDIOS
+                </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-6 font-mono text-xs uppercase tracking-wider text-gray-300">
+                <a href="#features" class="hover:text-amberRust transition-colors">FEATURES</a>
+                <a href="#schedule" class="hover:text-amberRust transition-colors">WIPE CYCLE</a>
+                <a href="#rules" class="hover:text-amberRust transition-colors">RULES</a>
+                <a href="https://discord.gg/VbzCrNtYEx" target="_blank" rel="noopener noreferrer" class="hover:text-amberRust transition-colors">DISCORD</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        lucide.createIcons();
+
+        function copyConsoleCommand() {
+            const commandText = document.getElementById("connect-command").textContent.trim();
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(commandText);
+            } else {
+                const tempInput = document.createElement("input");
+                tempInput.value = commandText;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                document.execCommand("copy");
+                document.body.removeChild(tempInput);
+            }
+
+            const copyBtn = document.getElementById("copy-btn");
+            const copyText = document.getElementById("copy-text");
+
+            copyBtn.classList.remove("bg-amberRust", "hover:bg-amberRust-bright");
+            copyBtn.classList.add("bg-emerald-500", "hover:bg-emerald-400");
+            copyText.textContent = "COPIED";
+
+            setTimeout(() => {
+                copyBtn.classList.remove("bg-emerald-500", "hover:bg-emerald-400");
+                copyBtn.classList.add("bg-amberRust", "hover:bg-amberRust-bright");
+                copyText.textContent = "COPY";
+            }, 2200);
+        }
+
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
