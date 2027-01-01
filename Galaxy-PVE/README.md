@@ -24,7 +24,7 @@ Official repository hosting the landing page assets, documentation, and live sta
 3. Paste the following command and press Enter:
 
 ```bash
-client.connect 0.0.0.0:3000
+client.connect 91.229.114.90:28048
 ```
 
 ---
