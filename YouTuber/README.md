@@ -24,7 +24,7 @@ A sleek, responsive dark-mode portfolio landing page built for tech content crea
 ## Quick Start
 
 1. **Clone or Download** the project repository.
-2. Ensure your avatar image is located at `images/Absent.png` (or update the `src` attribute on line 223 in `index.html`).
+2. Ensure your avatar image is located at `images/Absent.png` (or update the `src` attribute on the avatar `<img>` in `index.html`).
 3. Open `index.html` in any web browser to preview locally.
 
 ---
@@ -49,19 +49,17 @@ const YOUTUBE_API_KEY = 'YOUR_API_KEY_HERE';
 * **Channel Name & Tagline**: Update the `<h1>` and `.tagline` text inside the `<header>` block.
 * **Subscribe Button**: Change the `href` attribute in the primary CTA button:
 ```html
-<a href="https://youtube.com/@yourchannel" class="btn" target="_blank" rel="noopener">Subscribe on YouTube</a>
-
+<a href="https://youtube.com/@AbsentPlays" class="btn" target="_blank" rel="noopener noreferrer">Subscribe on YouTube</a>
 ```
 
-
-* **Featured Video**: Replace `dQw4w9WgXcQ` in the `<iframe>` `src` URL with your own YouTube video ID:
+* **Featured Video**: The `<iframe>` currently embeds your latest upload, "Pixel Quest | OldSchool Runescape" (`JG1VAEIxI08`). To feature another video, change the video ID in the `src` URL:
 ```html
-<iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" allowfullscreen title="Featured Video"></iframe>
-
+<iframe src="https://www.youtube.com/embed/JG1VAEIxI08" allowfullscreen title="Pixel Quest | OldSchool Runescape"></iframe>
 ```
 
+* **Contact Email**: The Contact section shows `absentservices@gmail.com`.
 
-* **Playlists & Social Links**: Update the card headers, description text, and social anchor links (`href`) inside the `<main>` and `<footer>` sections.
+* **Playlists & Social Links**: The three "Watch Series" cards still link to `#`. Replace them with real playlist links, or remove the links. The footer links to YouTube (`@AbsentPlays`), X (`absentplays`), GitHub (`AbsentPlays`), and Discord (`discord.gg/SD5AsvPrZW`).
 
 ---
 
