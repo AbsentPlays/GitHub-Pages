@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Pages | AbsentPlays</title>
+  <meta name="description" content="Free landing pages by AbsentPlays. Preview each page live and get the code on GitHub.">
+  <link rel="icon" type="image/png" href="images/logo-tran.png">
+  <style>
+    :root {
+      --bg: #0b0d14;
+      --card: #141824;
+      --card-hover: #1b2030;
+      --border: #262c3d;
+      --text: #e6e9f2;
+      --muted: #9aa3b8;
+      --accent: #6c8cff;
+      --accent-2: #38d9c0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      padding: 56px 0 36px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      background: radial-gradient(circle at 50% 0%, rgba(108, 140, 255, 0.18), transparent 60%);
+    }
+
+    .logo {
+      width: 84px;
+      height: 84px;
+      object-fit: contain;
+      margin-bottom: 14px;
+    }
+
+    header h1 {
+      font-size: clamp(1.7rem, 4vw, 2.4rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      color: var(--muted);
+      max-width: 620px;
+      margin: 10px auto 0;
+    }
+
+    main { padding: 40px 0 56px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      background: var(--card-hover);
+    }
+
+    .thumb {
+      aspect-ratio: 16 / 9;
+      background: #0f1220;
+      overflow: hidden;
+    }
+
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .body {
+      padding: 18px 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .tag {
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+      border: 1px solid rgba(56, 217, 192, 0.35);
+      border-radius: 999px;
+      padding: 2px 10px;
+    }
+
+    .desc {
+      color: var(--muted);
+      font-size: 0.93rem;
+      flex: 1;
+    }
+
+    .links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #0b0d14;
+    }
+
+    .btn-primary:hover { background: #8aa3ff; border-color: #8aa3ff; }
+
+    .btn-secondary:hover { border-color: var(--accent); background: rgba(108, 140, 255, 0.12); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 32px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer a { color: var(--accent); }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <img src="images/logo-tran.png" alt="AbsentPlays logo" class="logo">
+      <h1>GitHub Pages</h1>
+      <p>Free landing pages by AbsentPlays. Open any page live, or get its code from GitHub and use it for your own site.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="grid">
+
+        <article class="card">
+          <div class="thumb"><img src="Galaxy-PVE-2/images/topbanner.png" alt="Galaxy Rust PVE server banner" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">Rust Server</span>
+            <h2>Galaxy-PVE-2</h2>
+            <p class="desc">New landing page for the [US] GALAXY 2X PVE MONTHLY Rust server. Shows features, screenshots, the server address, and a one-click connect command.</p>
+            <div class="links">
+              <a class="btn btn-primary" href="Galaxy-PVE-2/">Live Preview</a>
+              <a class="btn btn-secondary" href="https://github.com/AbsentPlays/GitHub-Pages/tree/main/Galaxy-PVE-2" target="_blank" rel="noopener noreferrer">Get Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="Galaxy-PVE/images/banner.png" alt="Galaxy Rust PVE server banner" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">Rust Server</span>
+            <h2>Galaxy-PVE</h2>
+            <p class="desc">Older version of the Galaxy Rust PvE server page. Shows features, connect steps, and Discord links in a dark space theme.</p>
+            <div class="links">
+              <a class="btn btn-primary" href="Galaxy-PVE/">Live Preview</a>
+              <a class="btn btn-secondary" href="https://github.com/AbsentPlays/GitHub-Pages/tree/main/Galaxy-PVE" target="_blank" rel="noopener noreferrer">Get Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="Gaming/images/GamingPreview.png" alt="Gaming portfolio preview" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">Portfolio</span>
+            <h2>Gaming</h2>
+            <p class="desc">8-bit retro arcade portfolio page. Shows character stats, a project list, and a press-start footer in pixel style.</p>
+            <div class="links">
+              <a class="btn btn-primary" href="Gaming/">Live Preview</a>
+              <a class="btn btn-secondary" href="https://github.com/AbsentPlays/GitHub-Pages/tree/main/Gaming" target="_blank" rel="noopener noreferrer">Get Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="OSRS-Content Creator/images/OSRSPreview.png" alt="OSRS Content Creator preview" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">OSRS Creator</span>
+            <h2>OSRS Content Creator</h2>
+            <p class="desc">Link hub for an Old School RuneScape creator. Includes social links, sound effects, a stream schedule, videos, and a raid loot simulator.</p>
+            <div class="links">
+              <a class="btn btn-primary" href="OSRS-Content%20Creator/">Live Preview</a>
+              <a class="btn btn-secondary" href="https://github.com/AbsentPlays/GitHub-Pages/tree/main/OSRS-Content%20Creator" target="_blank" rel="noopener noreferrer">Get Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="OSRS-Cosmic/images/C0Preview.png" alt="Cosmic Order clan page preview" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">OSRS Clan</span>
+            <h2>OSRS-Cosmic</h2>
+            <p class="desc">Page for the Cosmic Order OSRS clan. Shows clan info, PvM and raid sections, events, leadership, and a join request form.</p>
+            <div class="links">
+              <a class="btn btn-primary" href="OSRS-Cosmic/">Live Preview</a>
+              <a class="btn btn-secondary" href="https://github.com/AbsentPlays/GitHub-Pages/tree/main/OSRS-Cosmic" target="_blank" rel="noopener noreferrer">Get Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="Rust-PVE/images/RustPVEReview.png" alt="Rust PvE community page preview" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">Rust Server</span>
+            <h2>Rust-PVE</h2>
+            <p class="desc">Community page for a relaxed Rust PvE server. Shows features, server rules, the wipe schedule, and a click-to-copy connect command.</p>
+            <div class="links">
+              <a class="btn btn-primary" href="Rust-PVE/">Live Preview</a>
+              <a class="btn btn-secondary" href="https://github.com/AbsentPlays/GitHub-Pages/tree/main/Rust-PVE" target="_blank" rel="noopener noreferrer">Get Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="Streamer/images/streamerpreview.png" alt="Streamer hub preview" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">Streamer</span>
+            <h2>Streamer</h2>
+            <p class="desc">Streamer link hub. Shows Twitch, YouTube, Kick, and Discord links, a weekly schedule, videos, and a Web Audio soundboard.</p>
+            <div class="links">
+              <a class="btn btn-primary" href="Streamer/">Live Preview</a>
+              <a class="btn btn-secondary" href="https://github.com/AbsentPlays/GitHub-Pages/tree/main/Streamer" target="_blank" rel="noopener noreferrer">Get Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="YouTuber/images/YTPreview.png" alt="YouTuber portfolio preview" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">YouTube</span>
+            <h2>YouTuber</h2>
+            <p class="desc">Dark YouTube creator page. Shows channel stats, a featured video, playlists, and a contact section. Stats load from the YouTube API.</p>
+            <div class="links">
+              <a class="btn btn-primary" href="YouTuber/">Live Preview</a>
+              <a class="btn btn-secondary" href="https://github.com/AbsentPlays/GitHub-Pages/tree/main/YouTuber" target="_blank" rel="noopener noreferrer">Get Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Made by <a href="https://github.com/AbsentPlays" target="_blank" rel="noopener noreferrer">AbsentPlays</a> · Open source under the MIT License</p>
+    </div>
+  </footer>
+
+</body>
+</html>

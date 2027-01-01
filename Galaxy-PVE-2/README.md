@@ -9,7 +9,7 @@ Official repository hosting the landing page assets, documentation, and live sta
 ## 🎮 Server Overview
 
 * **Server Name:** `[US] GALAXY 2X PVE MONTHLY`
-* **Direct Connect IP:** `0.0.0.0:3000`
+* **Direct Connect IP:** `91.229.114.90:28048`
 * **Discord Community:** [https://discord.gg/SD5AsvPrZW](https://discord.gg/SD5AsvPrZW)
 * **Game Type:** Rust PVE (Player vs. Environment)
 

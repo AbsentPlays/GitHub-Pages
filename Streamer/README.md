@@ -25,7 +25,7 @@ This landing page serves as a central showcase for live streams, social handles,
 ## 🚀 Deployment Instructions (GitHub Pages)
 1. Fork or Clone this repository to your GitHub account.
 2. Update the profile details, links, and text inside index.html.
-3. Add your profile picture as images/absent.png.
+3. Add your profile picture as images/Absent.png.
 4. Go to your repository settings on GitHub:
 * Navigate to Settings > Pages.
 * Under Build and deployment, set Source to Deploy from a branch.
@@ -40,11 +40,16 @@ This landing page serves as a central showcase for live streams, social handles,
 Edit the <header> block in index.html to change your streamer name, bio, and category tags:
 
 
-```<h1 class="streamer-name">YourName</h1> <p class="streamer-tagline">Variety Gaming & Community Streams</p>```
+```<h1 class="streamer-name">Absentplays</h1> <p class="streamer-tagline">Variety Gaming & Community Streams</p>```
 
 2. Social Media Links
-Update the href values inside .socials-grid:
-``<a href="[https://twitch.tv/YOUR_HANDLE](https://twitch.tv/YOUR_HANDLE)" target="_blank" class="social-card twitch">``
+Update the href values inside .socials-grid. The page currently uses:
+```html
+<a href="https://twitch.tv/absentplays" target="_blank" rel="noopener noreferrer" class="social-card twitch">
+<a href="https://youtube.com/@AbsentPlays" target="_blank" rel="noopener noreferrer" class="social-card youtube">
+<a href="https://kick.com/absentplays" target="_blank" rel="noopener noreferrer" class="social-card kick">
+<a href="https://discord.gg/SD5AsvPrZW" target="_blank" rel="noopener noreferrer" class="social-card discord">
+```
 
 4. Stream Schedule
 Update stream times and days inside the .schedule-item elements in index.html.

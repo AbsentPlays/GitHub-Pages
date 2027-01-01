@@ -49,7 +49,7 @@ Locate the `<header>` section inside `index.html` to update the creator title, s
 Update the `href` attributes in the `.socials-grid` section:
 
 ```html
-<a href="https://twitch.tv/absentplays" target="_blank" class="social-card twitch">
+<a href="https://twitch.tv/absentplays" target="_blank" rel="noopener noreferrer" class="social-card twitch">
 ```
 
 ### 3. Modifying Audio Effects & Drop Rates

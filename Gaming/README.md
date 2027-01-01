@@ -36,8 +36,11 @@ HTML portfolio page with an 8-bit retro arcade look
 
 ### 🏆 Achievements (Featured Projects)
 
-* **[Project Alpha](https://www.google.com/search?q=https://github.com/yourusername/project-alpha)** — A multiplayer 2D arcade game built with Socket.io and HTML5 Canvas.
-* **[Project Beta](https://www.google.com/search?q=https://github.com/yourusername/project-beta)** — CLI dashboard for tracking gaming backlog and achievements.
+* **Quest 01** — A web-based 2D RPG engine built with HTML5 Canvas and JavaScript.
+* **Quest 02** — Discord bot tracking esports tournament stats and player rankings.
+* **Quest 03** — Pixel art inventory management app built with React and Node.js.
+
+The page shows these as text only. The "VIEW QUEST" buttons were removed because no project links exist yet. Add an `<a class="btn">` link back when you have real project URLs.
 
 ---
 
@@ -47,15 +50,12 @@ HTML portfolio page with an 8-bit retro arcade look
 
 ### 💬 Connect with Me
 
-* **Discord:** `YourName#0000`
-* **Twitch:** `[twitch.tv/yourusername](https://twitch.tv)`
-* **LinkedIn:** `[linkedin.com/in/yourusername](https://linkedin.com)`
+* **YouTube:** [youtube.com/@AbsentPlays](https://youtube.com/@AbsentPlays)
+* **X / Twitter:** [twitter.com/absentplays](https://twitter.com/absentplays)
+* **Discord:** [discord.gg/SD5AsvPrZW](https://discord.gg/SD5AsvPrZW)
+* **GitHub:** [github.com/AbsentPlays](https://github.com/AbsentPlays)
 
-```
-
-Replace `yourusername` and `Your Name` with your real details to complete setup.
-
-```
+The page footer credits AbsentPlays. The page itself does not show these links; add them to the footer if you want them on the site.
 ---
 
 ## License
