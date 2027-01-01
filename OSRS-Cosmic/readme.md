@@ -27,9 +27,9 @@ A lightweight, single-page landing website built for **Cosmic Order**, an Old Sc
 
 Open `index.html` in your editor and update the following placeholders:
 
-* **Discord Invite Link:** Replace `[https://discord.gg/YOUR_DISCORD_LINK](https://discord.gg/YOUR_DISCORD_LINK)` with your active invite link.
+* **Discord Invite Link:** The page uses `https://discord.gg/SD5AsvPrZW`. Update the three links, the footer link, and the `window.open` call in `handleFormSubmit` if you change the invite.
 * **Header Banner:** Ensure your banner image is stored at `images/cosmic-banner.png` (or update line 223 to match your image path).
-* **Leadership Names:** Update `[Your RSN]`, `[Deputy 1]`, `[Mod 1]`, and `[Event Coordinator]` under the `#ranks` section with your actual staff RSNs.
+* **Leadership Names:** Under `#ranks`, the owner card shows `Absent`. The other three cards show `Moderators`, `Coordinators`, and `Community Leads` as names, which look like role labels. Replace them with the real staff RSNs.
 
 ### 3. Deploy to GitHub Pages
 
