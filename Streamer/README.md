@@ -8,7 +8,6 @@ This landing page is a central showcase for live streams, social handles, stream
 
 ## ✨ Features & Highlights
 
-- **Live Stream Banner Indicator**: Highlight active stream status right at the top of the page.
 - **Interactive Audio Engine**: Web Audio API soundboard generating retro sound effects (*GG Fanfare*, *Rare Loot*, *Level Up*) without external audio files.
 - **Social Media Hub**: Quick links to Twitch, YouTube, Kick, and Discord.
 - **Stream Schedule Section**: Clean display for stream days and times.
